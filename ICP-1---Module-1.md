@@ -2,7 +2,7 @@
 
 **ICP 1 - Module 1 Introduction to Python**
 
-**Introduction: **
+**Introduction:**
 
 In this ICP we learn all the basic python concepts like strings, types, list, operators, boolean, import statements, If... else statements, while loop, for loop, range and combining statements
 
@@ -12,16 +12,25 @@ In this ICP we learn all the basic python concepts like strings, types, list, op
 2. PyCharm IDE
 3. Anaconda package
 
+**Task 1:**
 
-[Task 1 ](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%201/Task%201.PNG)
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%201/Task%201.PNG)
 
-[Task 2.1](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%201/Task%202.1.PNG)
+**Task 2.1:**
 
-[Task 2.2](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%201/Task%202.2.PNG)
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%201/Task%202.1.PNG)
 
-[Task 3](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%201/Task%203.PNG)
+**Task 2.2:**
 
-[Output](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%201/output.PNG)
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%201/Task%202.2.PNG)
+
+**Task 3:**
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%201/Task%203.PNG)
+
+**Output:**
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%201/output.PNG)
 
 **Configurations:**
 
