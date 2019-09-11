@@ -38,7 +38,7 @@ Str = “Good evening”
 Output: Go vnn
 Note: You need to create a function named “string_alternative” for this program and call it from main function.
 
-**Code: **
+**Code:**
 ![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%202/Task%202.PNG)
 
 **Output:**
@@ -46,14 +46,19 @@ Note: You need to create a function named “string_alternative” for this prog
 
 
 **Task 3:** Write a python program to find the wordcount in a file for each line and then print the output.Finally store the output back to the file.
+
 Input:a file includes two line
+
 Python Course
 Deep Learning Course 
+
 Output:
+
 Python: 1
 Course: 2
 Deep: 1
 Learning: 1
+
 Note: Your program should work for any number of lines.
 
 **Code:** 
