@@ -34,8 +34,10 @@ Output: [68.03, 70.3, 65.77, 67.13]
 
 
 **Task 2:** Write a program that returns every other char of a given string starting with first using a function named “string_alternative”
+
 Str = “Good evening”
 Output: Go vnn
+
 Note: You need to create a function named “string_alternative” for this program and call it from main function.
 
 **Code:**
