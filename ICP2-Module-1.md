@@ -1,4 +1,5 @@
 **Name: Maseerah Muradabadi        Class ID: 23**
+
 **ICP 2 - Module 1 - Loops, List, Tuples, Functions in Python**
 
 **Introduction:**
@@ -10,9 +11,9 @@ c.Various kinds of Loops: definite and indefinite loops, using files in loops, N
 
 **Installations:**
 
-Python 3.7.4
-PyCharm IDE
-Anaconda package
+1. Python 3.7.4
+2. PyCharm IDE
+3. Anaconda package
 
 
 The entire source code for the below tasks in python can be found [here](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/tree/master/Source%20Code/ICP%202)
