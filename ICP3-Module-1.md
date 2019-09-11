@@ -32,7 +32,7 @@ c. Create a function to average salary
 d. Create a Fulltime Employeeclass and it should inherit the properties of Employee classe. Create the instances of Fulltime Employeeclass and Employee class and call their member functions.
 
 **Code:**
-![]https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%203/Employee%20task1.1.PNG
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%203/Employee%20task1.1.PNG)
 
 ![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/ICP%203/Employee%20task1.2.PNG)
 
