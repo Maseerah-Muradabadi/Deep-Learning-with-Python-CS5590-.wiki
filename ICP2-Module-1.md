@@ -52,13 +52,17 @@ Note: You need to create a function named “string_alternative” for this prog
 Input:a file includes two line
 
 Python Course
+
 Deep Learning Course 
 
 Output:
 
 Python: 1
+
 Course: 2
+
 Deep: 1
+
 Learning: 1
 
 Note: Your program should work for any number of lines.
