@@ -87,7 +87,7 @@ Evaluate the model on testing part using score and classification_report(y_true,
 
 **Explaination:** The SVC using radial bias function kernel did not increase our performance in terms of accuracy when compared with the linear SVC. Usually the rbf SVC has a better accuracy than linear SVC. But since our rbf algorithm did not improve our accuracy we can say that our data is linearly separated and does not require higher dimensions to separate it.
 
-**Configurations: **
+**Configurations:**
 
 Before using any libraries, install them via project interpreter while having Anaconda installed. 
 
