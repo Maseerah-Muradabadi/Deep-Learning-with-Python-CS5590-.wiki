@@ -1,13 +1,15 @@
 Name : Maseerah Muradabadi(Class ID: 23)
-Team: Vamsi Draksharam (Class ID: 14), Ahmed Siddiqui (Class ID: 30)
 
 
 LAB1 Submission – Deep Learning with Python CS5590 Module 1
+
 The source code file is [here](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/tree/master/Source%20Code/lab%20codes)
 
 Team Members: 
 1.	Vamsi Draksharam (Class ID: 14) – Programs 1, 2 & 8
-2.	Maseerah Muradabadi (Class ID: 23) – Programs 4, 5 & 6
+
+2.	Maseerah Muradabadi (Class ID: 23) – Programs 4, 5 & 6 [Video link](https://www.loom.com/share/c0e7d8e9235340e1b2666796fe8d9abb)
+
 3.	Ahmed Siddiqui (Class ID: 30) – Programs 3 & 7 (only 2 because both these programs were lengthy and time consuming) [Video link](https://drive.google.com/file/d/1JtfV6JQbDBYquyiLDeW-1i3M4Bx9iYEZ/view)
 
 [Documentation: Written by every team member for their respective programs]
@@ -24,15 +26,17 @@ Features: Sample input and output are used to verify the program
 
 Code Steps:
 
+
 Step 1: There is a method and a main function that controls the program flow, in main we take user’s input and return the longest substring
 
 Step 2: In method longest_substring, we are using a dictionary to store the letters that were input, we check if the word  is present in the dictionary or not, if it is present then skip it and don’t add it to the dict, lastly print all dict contents
 
 Step 3: Program goes to the main function for the execution
  
-
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/1/Screenshot%20(257).png)
 
 Output: Sample input is provided
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/1/Screenshot%20(258).png)
  
 Configurations: No configurations needed
 
@@ -59,10 +63,11 @@ Step 3: In method sorting, if the value of an item is first in a tuple then we s
 
 Step 4: We assign the tuple with values, create an empty dict and call the tuple to dict method and print the converted  values in dict
 
- 
+ ![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/2/Screenshot%20(261).png)
 
 Output: The dictionary does follow key: value convention, with student name as key and course and marks as a list of values
  
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/2/Screenshot%20(262).png)
 
 Configurations: No configurations needed
 
@@ -97,10 +102,19 @@ Step 5: Create child class Pilot with multiple inheritance having parent classes
 
 Step 6: In main function assign values to all the classes created and call every class to get the output
   
-       
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/3/Screenshot%20(275).png)
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/3/Screenshot%20(276).png)
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/3/Screenshot%20(277).png)
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/3/Screenshot%20(279).png)
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/3/Screenshot%20(280).png)
 
 Output: Displays all the persons info and passenger details and flight detail
- 
+
+ ![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/3/output.PNG)
 
 Configurations: No configurations needed
 
@@ -118,6 +132,7 @@ Objective: Web scrape contents from a clustering table present on the given webs
 
 Features: The table on the given webpage looks like the one given below, it is a table describing clustering methods 
  
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/4/clustering%20table.PNG)
 Code Steps:
 
 Step 1: Import request and BeautifulSoup library
@@ -130,8 +145,11 @@ Step 4: Since we need to access contents of a table, we will first find all the 
 
 Step 5: Using a lost comprehension, we will loop through the table rows to find the table data ‘td’, and fetch all the texts using i.text in td and print the contents 
  
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/4/code%20ques%204.PNG)
+
 Output: Prints all the text from the clustering table 
- 
+ ![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/4/output%204.PNG)
+
 Configuration: Make sure that the webpage allows webscraping or else you will end up with null values as output
 
 Limitations: No limitations
@@ -147,7 +165,7 @@ b. Apply the three classification algorithms Naïve Bayes, SVM and KNN on the ch
 
 Objective: Perform EDA and fit classification algorithms like Naïve Bayes, KNN and SVM 
 
-Features:  We are using the titanic.csv ass our data set, our target is ‘Survived’ and we have features like PassengerId, Name, Age, Sex etc.
+Features:  We are using the titanic.csv ass our data set, our target is ‘Survived’ and we have features like PassengerId, Name, Age, Sex etc. 
 
 Code Steps:
 
@@ -168,16 +186,24 @@ Step 7: For column Sex convert categorical row values male and female to numeric
 Step 8: Fit models naïve bayes, knn and svm by calling the model and then fitting it on traing data and predicted the model on testing data and finally calculating the accuracy using metrics.accuracy_score()
 
 
+ ![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/5/code%20ques%205%20part%201.1.PNG)
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/5/code%20ques%205%20part%201.2.PNG)
  
  
- 
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/5/code%20ques%205%20part%202.PNG)
+
+
 Output:
 Showing the null sum count from each column
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/5/output%20ques%205%20part%201.1.PNG)
  
 Values before and after conversion:
  
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/5/output%20quest%205%20part%201.2.PNG)
 SVM outperformed NB and KNN
  
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/5/output%20ques%205%20part%202.PNG)
 Configurations: Check data set after each step
 
 Limitations: No limitations
@@ -205,6 +231,7 @@ In the data we see 17 rows that are customer id, balance, purchases, installment
 These columns are contributing some knowledge about the target ‘tenure’
 Tenure generally has many meanings but according to this data given it means ‘reverse mortgage’
  
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/6/dataset.PNG)
 Explaining our data: 
 Say an old customer of age 62 has a property of x dollars, now he will apply for a monthly loan by keeping his property in the bank. More technically: a reverse mortgage is a loan. A homeowner who is 62 or older and has considerable home equity can borrow against the value of their home and receive funds as a lump sum, fixed monthly payment or line of credit. Unlike a forward mortgage—the type used to buy a home—a reverse mortgage doesn’t require the homeowner to make any loan payments.
 
@@ -228,17 +255,28 @@ Step 8: Using list comprehension, loop through the the number of K clusters and 
 
 Step 9: using seaborn libraries use the top 4 correlated features and plot two graphs to get insights on the data. Pick the one that defines the clusters clearly and analyze it
 
+ ![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/6/code%20part%201.PNG)
  
- 
- 
+ ![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/6/code%20part%202.PNG)
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/6/code%20part%203.PNG)
+
 Output:  
 
- 
- 
-The optimal number of clusters is k=8
- 
+ ![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/6/output%201.PNG)
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/6/output%202.PNG)
+
+ The optimal number of clusters is k=8
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/6/output%203.png)
+
+
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/6/output%204.png)
 The above plot does not separate the data properly giving any meaning information about tenure
- 
+
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/6/output%205.png)
 The graph above clearly shows the reasons when tenure can be approved for customer xyz
 
 Findings:
@@ -309,18 +347,30 @@ Step 8: Using most_common() function we fetch the most common trigrams and top 1
 Step 9: Carry out sentence tokenization, create an empty list to store the concatenated sentences, loop though the 
 trigrams and fetch most repeated sentences and append them to the list. If the trigram are present in the top 10 trigrams then add them to the list
 
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/7/Code7.1.PNG)
  
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/7/Code7.2.PNG)
  
- 
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/7/Code7.3.PNG)
+
 Output:
  
- 
- 
- 
- 
- 
- 
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/7/Output7.1.PNG)
 
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/7/Output7.2.PNG)
+ 
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/7/Output7.3.PNG)
+ 
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/7/Output7.4.PNG)
+ 
+ 
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/7/Output7.5.PNG)
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/7/Output7.6.PNG)
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/7/Output7.7.PNG)
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/7/Output7.8.PNG)
 
 Configurations: import libraries correctly and also looping must be done right
 
@@ -352,9 +402,18 @@ Step 5: Take log transform of the data and fit the multiple regression model on 
 
 Step 6: Plot the graph for predicted sales and actual food sales, plot a heatmap of all the features and their correlations using seaborn library
    
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/8/Screenshot%20(270).png)
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/8/Screenshot%20(271).png)
+
 
 Output:
-   
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/8/Screenshot%20(272).png) 
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/8/Screenshot%20(273).png)
+
+![](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/blob/master/Documentation/lab1/8/Screenshot%20(274).png)
 
 Configurations:
 
