@@ -5,7 +5,7 @@ Name : Maseerah Muradabadi(Class ID: 23)
 
 The source code files and all the input csv files are  [here](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/tree/master/Source%20Code/lab%20codes)
 
-**Team Members:**
+**Team Members**
 1.	Vamsi Draksharam (Class ID: 14) – Programs 1, 2 & 8
 
 2.	Maseerah Muradabadi (Class ID: 23) – Programs 4, 5 & 6 [Video link](https://www.loom.com/share/c0e7d8e9235340e1b2666796fe8d9abb)
@@ -14,9 +14,9 @@ The source code files and all the input csv files are  [here](https://github.com
 
 **[Documentation: Written by every team member for their respective programs]**
 
-**Question 1: Write a program to find a longest substring without repeating characters from a given string input from the console. **
+**Question 1: Write a program to find a longest substring without repeating characters from a given string input from the console.**
 
-**Sample Input: ‘ababcdxa’ **
+**Sample Input: ‘ababcdxa’**
 
 **Sample Output: abcdx.**
 
