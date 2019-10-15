@@ -1,24 +1,24 @@
 Name : Maseerah Muradabadi(Class ID: 23)
 
 
-LAB1 Submission – Deep Learning with Python CS5590 Module 1
+**LAB1 Submission – Deep Learning with Python CS5590 Module 1**
 
 The source code files and all the input csv files are  [here](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/tree/master/Source%20Code/lab%20codes)
 
-Team Members: 
+**Team Members: **
 1.	Vamsi Draksharam (Class ID: 14) – Programs 1, 2 & 8
 
 2.	Maseerah Muradabadi (Class ID: 23) – Programs 4, 5 & 6 [Video link](https://www.loom.com/share/c0e7d8e9235340e1b2666796fe8d9abb)
 
 3.	Ahmed Siddiqui (Class ID: 30) – Programs 3 & 7 (only 2 because both these programs were lengthy and time consuming) [Video link](https://drive.google.com/file/d/1JtfV6JQbDBYquyiLDeW-1i3M4Bx9iYEZ/view)
 
-[Documentation: Written by every team member for their respective programs]
+**[Documentation: Written by every team member for their respective programs]**
 
-Question 1: Write a program to find a longest substring without repeating characters from a given string input from the console. 
+**Question 1: Write a program to find a longest substring without repeating characters from a given string input from the console. **
 
-Sample Input: ‘ababcdxa’ 
+**Sample Input: ‘ababcdxa’ **
 
-Sample Output: abcdx.
+**Sample Output: abcdx.**
 
 Objective: Finding longest substring containing no repetitions
 
@@ -44,10 +44,10 @@ Limitations: No limitations
 
 References: No references needed
 
-Question 2: Suppose you have a list of tuples as follows:[( ‘John’, (‘Physics’, 80)) , (‘ Daniel’, (‘Science’, 90)), (‘John’, (‘Science’, 95)), (‘Mark’,(‘Maths’, 100)), (‘Daniel’, (’History’, 75)), (‘Mark’, (‘Social’, 95))]
+**Question 2: Suppose you have a list of tuples as follows:[( ‘John’, (‘Physics’, 80)) , (‘ Daniel’, (‘Science’, 90)), (‘John’, (‘Science’, 95)), (‘Mark’,(‘Maths’, 100)), (‘Daniel’, (’History’, 75)), (‘Mark’, (‘Social’, 95))]**
 
 
-Create a dictionary with keys as names and values as list of (subjects, marks) in sorted order.{John : [(‘Physics’, 80), (‘Science’, 95)]Daniel : [ (’History’, 75), (‘Science’, 90)]Mark : [ (‘Maths’, 100), (‘Social’, 95)]}
+**Create a dictionary with keys as names and values as list of (subjects, marks) in sorted order.{John : [(‘Physics’, 80), (‘Science’, 95)]Daniel : [ (’History’, 75), (‘Science’, 90)]Mark : [ (‘Maths’, 100), (‘Social’, 95)]}**
 
 Objective: Tuple to Dictionary conversion
 
@@ -77,11 +77,11 @@ References:
 1.	Class slides and programs 
 
 
-Question 3: Write  a  python  program  to  create  any  one  of  the  following  management systems.
+**Question 3: Write  a  python  program  to  create  any  one  of  the  following  management systems.**
 
- 1.   Airline   Booking   Reservation   System  (e.g.   classes   Flight,   Person, Employee,   Passenger etc.)
+ **1.   Airline   Booking   Reservation   System  (e.g.   classes   Flight,   Person, Employee,   Passenger etc.)**
 
-2. Library Management System (eg: Student, Book, Faculty, Department etc.).
+**2. Library Management System (eg: Student, Book, Faculty, Department etc.).**
 
 Objective: Airline Booking Reservation System, An application that registers customer flights from source stop to destination stop
 
@@ -124,9 +124,9 @@ References:
 1.	Class slides and programs
 
 
-Question 4:  Go  to https://scikit-learn.org/stable/modules/clustering.html#clustering and fetch comparison of the clustering algorithms in scikit-learn.
+**Question 4:  Go  to https://scikit-learn.org/stable/modules/clustering.html#clustering and fetch comparison of the clustering algorithms in scikit-learn.**
 
-Hint: Use BeautifulSoup package.
+**Hint: Use BeautifulSoup package.**
 
 Objective: Web scrape contents from a clustering table present on the given website
 
@@ -159,9 +159,9 @@ References:
 
 
 
-Question 5: Pick  any  dataset  from  the  dataset  sheet  in  the  class  sheet  or  online  which includes both numeric and non-numeric features a. Perform exploratory data analysis on the data set (like Handling null values, removing  the  features  not  correlated  to  the  target  class,  encoding  the categorical features, ...) 
+**Question 5: Pick  any  dataset  from  the  dataset  sheet  in  the  class  sheet  or  online  which includes both numeric and non-numeric features a. Perform exploratory data analysis on the data set (like Handling null values, removing  the  features  not  correlated  to  the  target  class,  encoding  the categorical features, ...) **
 
-b. Apply the three classification algorithms Naïve Bayes, SVM and KNN on the chosen data set and report which classifier gives better result.
+**b. Apply the three classification algorithms Naïve Bayes, SVM and KNN on the chosen data set and report which classifier gives better result.**
 
 Objective: Perform EDA and fit classification algorithms like Naïve Bayes, KNN and SVM 
 
@@ -215,11 +215,11 @@ References:
 2. In class programming code
 
 
-Question 6: Choose  any  dataset  of  your  choice.  Apply  K-means  on  the  dataset  and visualize the clusters using matplotlib or seaborn.
+**Question 6: Choose  any  dataset  of  your  choice.  Apply  K-means  on  the  dataset  and visualize the clusters using matplotlib or seaborn.**
 
-a. Report which K is the best using the elbow method.
+**a. Report which K is the best using the elbow method.**
 
-b.  Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised approaches (before applying clustering clean the data set with the EDA learned in the class)
+**b.  Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised approaches (before applying clustering clean the data set with the EDA learned in the class)**
 
 Solution:
 
@@ -298,7 +298,7 @@ References:
 
 2. https://www.investopedia.com/mortgage/reverse-mortgage/
 
-Question 7 : Write a program in which take an Input file, use the simple approach below to summarize a text file:Link to input file: https://umkc.box.com/s/7by0f4540cdbdp3pm60h5fxxffefsvrw
+**Question 7 : Write a program in which take an Input file, use the simple approach below to summarize a text file:Link to input file: https://umkc.box.com/s/7by0f4540cdbdp3pm60h5fxxffefsvrw**
 
 a. Read the data from a file
 
@@ -382,9 +382,10 @@ References:
 
 2. In class programming code
 
-Question 8: Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set with the EDA learned in the class).
+**Question 8: Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set with the EDA learned in the class).**
 
- Evaluate the model using RMSE  and  R2  and  also  report  if  you  saw  any  improvement before and after the EDA.
+ **Evaluate the model using RMSE  and  R2  and  also  report  if  you  saw  any  improvement before and after the EDA.**
+
 Objective: Perform multiple regression and calculate the rmse and r^2, next perform EDA and calculate the same
 Features: We are using the food sales data that contains info about the sales for certain foods along with state tax, no of meals, bus persons, productivity rate etc
 
