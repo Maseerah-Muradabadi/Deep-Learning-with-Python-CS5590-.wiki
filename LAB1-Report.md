@@ -5,12 +5,15 @@ Name : Maseerah Muradabadi(Class ID: 23)
 
 The source code files and all the input csv files are  [here](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/tree/master/Source%20Code/lab%20codes)
 
+Youtube [link](https://www.youtube.com/watch?v=qTqJeeGNA-U&feature=youtu.be)
+
+
 **Team Members**
 1.	Vamsi Draksharam (Class ID: 14) – Programs 1, 2 & 8
 
-2.	Maseerah Muradabadi (Class ID: 23) – Programs 4, 5 & 6 [Video link](https://www.loom.com/share/c0e7d8e9235340e1b2666796fe8d9abb)
+2.	Maseerah Muradabadi (Class ID: 23) – Programs 4, 5 & 6 
 
-3.	Ahmed Siddiqui (Class ID: 30) – Programs 3 & 7 (only 2 because both these programs were lengthy and time consuming) [Video link](https://drive.google.com/file/d/1BgwWqQBEp8-9kb1wnsBr6VppVhpsPshT/view)
+3.	Ahmed Siddiqui (Class ID: 30) – Programs 3 & 7 (only 2 because both these programs were lengthy and time consuming) 
 
 
 **[Documentation: Written by every team member for their respective programs]**
