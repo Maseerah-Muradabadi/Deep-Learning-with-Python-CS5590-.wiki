@@ -159,7 +159,7 @@ References:
 
 
 
-**Question 5: Pick  any  dataset  from  the  dataset  sheet  in  the  class  sheet  or  online  which includes both numeric and non-numeric features a. Perform exploratory data analysis on the data set (like Handling null values, removing  the  features  not  correlated  to  the  target  class,  encoding  the categorical features, ...) **
+**Question 5: Pick  any  dataset  from  the  dataset  sheet  in  the  class  sheet  or  online  which includes both numeric and non-numeric features a. Perform exploratory data analysis on the data set (like Handling null values, removing  the  features  not  correlated  to  the  target  class,  encoding  the categorical features, ...)**
 
 **b. Apply the three classification algorithms Naïve Bayes, SVM and KNN on the chosen data set and report which classifier gives better result.**
 
