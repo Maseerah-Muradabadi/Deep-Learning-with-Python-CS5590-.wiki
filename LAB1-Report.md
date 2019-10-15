@@ -3,6 +3,7 @@ Team: Vamsi Draksharam (Class ID: 14), Ahmed Siddiqui (Class ID: 30)
 
 
 LAB1 Submission – Deep Learning with Python CS5590 Module 1
+The source code file is [here](https://github.com/Maseerah-Muradabadi/Deep-Learning-with-Python-CS5590-/tree/master/Source%20Code/lab%20codes)
 
 Team Members: 
 1.	Vamsi Draksharam (Class ID: 14) – Programs 1, 2 & 8
